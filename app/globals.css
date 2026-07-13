@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+  /* Polices */
+  --font-titre: var(--font-itim);
+  --font-corps: var(--font-merriweather);
+
+  /* Couleurs */
+  --color-primaire: #2563EB;
+  --color-secondaire: #F59E0B;
+}
+
+body {
+  font-family: var(--font-corps);
+  background: #f8fafc;
+  color: #1f2937;
+}
